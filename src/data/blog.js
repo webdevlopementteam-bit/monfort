@@ -8,4 +8,22 @@ const post = {
   imageAlt: "Kitchen sink and bathroom fittings",
 };
 
+export const bathroomAccessoriesPost = {
+  title: "Bathroom Accessories: Complete Guide to Choosing the Best Products for a Modern Bathroom",
+  metaTitle: "Bathroom Accessories: 9 Essential Products for Modern Bathrooms",
+  description: "Explore 9 essential Bathroom Accessories including health faucets, jet sprays, brass taps, overhead showers, soap dispensers and more for modern homes.",
+  keywords: [
+    "Bathroom Accessories",
+    "Modern Bathroom Accessories",
+    "Bathroom Fittings",
+    "Bathroom Taps",
+  ],
+  path: "/bathroom-accessories-for-modern-bathrooms",
+  image: "/blog/blog2.jpeg",
+  imageAlt: "Monfort bathroom accessories including overhead shower, tap, soap dispenser, towel ring and health faucet",
+};
+
+// Newest first.
+export const posts = [bathroomAccessoriesPost, post];
+
 export default post;

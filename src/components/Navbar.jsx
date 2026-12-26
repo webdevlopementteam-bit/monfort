@@ -16,7 +16,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import { usePathname } from "next/navigation";
-import post from "@/data/blog";
+import { posts } from "@/data/blog";
 
 const productMenu = [
   {
@@ -65,7 +65,7 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [mobileProductsOpen, setMobileProductsOpen] = useState(false);
   const pathName = usePathname();
-  const isBlogArticle = pathName === post.path;
+  const isBlogArticle = posts.some((post) => pathName === post.path);
 
   const navLinks = [
     { name: "Home", href: "/" },

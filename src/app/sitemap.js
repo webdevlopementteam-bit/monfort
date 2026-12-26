@@ -4,7 +4,7 @@ import {
   premiumAccessories,
 } from "@/data.js";
 import { SITE_URL } from "@/lib/seo";
-import post from "@/data/blog";
+import { posts } from "@/data/blog";
 
 const QUARTZ_SINK_SLUG = "quartz-sink";
 
@@ -15,8 +15,12 @@ export default function sitemap() {
     { path: "/", priority: 1, changeFrequency: "daily" },
     { path: "/about", priority: 0.8, changeFrequency: "daily" },
     { path: "/contact", priority: 0.8, changeFrequency: "daily" },
-    { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
-    { path: post.path, priority: 0.7, changeFrequency: "monthly" },
+    { path: "/blog", priority: 0.8, changeFrequency: "daily" },
+    ...posts.map((post) => ({
+      path: post.path,
+      priority: 0.7,
+      changeFrequency: "daily",
+    })),
     { path: "/products", priority: 0.9, changeFrequency: "daily" },
     {
       path: "/products/kitchen-sinks-manufacturer",
